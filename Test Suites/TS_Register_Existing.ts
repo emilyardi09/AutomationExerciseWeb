@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS_Register_Existing</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>5a70e3ec-09bf-448a-af68-80b7b5fe5a3f</testSuiteGuid>
+   <testCaseLink>
+      <guid>69b7488e-82a5-4d9c-ae2d-79e9fb30b52b</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Register/1. Register_existing_name_and_email</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>bfa48a18-00cc-4a35-b4fb-75baf6306da7</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Register_existing</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>bfa48a18-00cc-4a35-b4fb-75baf6306da7</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>name</value>
+         <variableId>402a073e-444c-4c29-8ed2-387507830e3c</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>bfa48a18-00cc-4a35-b4fb-75baf6306da7</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>email</value>
+         <variableId>0a27c476-473c-4690-abc9-84d78712187e</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

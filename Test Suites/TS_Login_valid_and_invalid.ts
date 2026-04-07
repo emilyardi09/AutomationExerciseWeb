@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS_Login_valid_and_invalid</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>567d992e-121a-4773-94db-f9c3ceb2da75</testSuiteGuid>
+   <testCaseLink>
+      <guid>26a1a9f5-3bf0-4223-a668-e3dfc0152061</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Login/Login</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>d597c663-2cfe-4eec-938e-205c1fe81a00</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Login</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>d597c663-2cfe-4eec-938e-205c1fe81a00</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>testType</value>
+         <variableId>0cf999bf-2467-49cf-b242-e96adc405d07</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>d597c663-2cfe-4eec-938e-205c1fe81a00</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>email</value>
+         <variableId>d1bbc211-7766-42f7-a40e-83e6cd062ebb</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>d597c663-2cfe-4eec-938e-205c1fe81a00</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>0bb36750-ea5d-4e5e-88b4-afd6b0fd734e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>d597c663-2cfe-4eec-938e-205c1fe81a00</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>expectedError</value>
+         <variableId>d205af72-fd19-4f13-b748-03df35846f8d</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>d597c663-2cfe-4eec-938e-205c1fe81a00</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>notes</value>
+         <variableId>4bb7e8e2-60fa-4921-b436-e5faf6e1b573</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

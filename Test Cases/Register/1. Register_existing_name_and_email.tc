@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>1. Register_existing_name_and_email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c4cc698b-a738-4c30-9283-cd29f312c11d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>402a073e-444c-4c29-8ed2-387507830e3c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0a27c476-473c-4690-abc9-84d78712187e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'learncloud4'</defaultValue>
+      <description></description>
+      <id>402a073e-444c-4c29-8ed2-387507830e3c</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+   <variable>
+      <defaultValue>'learncloud4@gmail.com'</defaultValue>
+      <description></description>
+      <id>0a27c476-473c-4690-abc9-84d78712187e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+</TestCaseEntity>
